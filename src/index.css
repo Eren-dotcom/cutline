@@ -1,0 +1,66 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+body {
+  font-feature-settings: 'tnum' 1;
+}
+
+.font-mono,
+input[type='number'],
+input[type='datetime-local'] {
+  font-variant-numeric: tabular-nums;
+}
+
+::selection {
+  background: #f95716;
+  color: #fafafa;
+}
+
+*::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+*::-webkit-scrollbar-track {
+  background: #171717;
+}
+*::-webkit-scrollbar-thumb {
+  background: #404040;
+  border-radius: 4px;
+}
+*::-webkit-scrollbar-thumb:hover {
+  background: #f95716;
+}
+
+input[type='range'] {
+  height: 4px;
+  border-radius: 2px;
+  background: #262626;
+  appearance: none;
+}
+input[type='range']::-webkit-slider-thumb {
+  appearance: none;
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: #f95716;
+  border: 2px solid #171717;
+  cursor: pointer;
+}
+input[type='range']::-moz-range-thumb {
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: #f95716;
+  border: 2px solid #171717;
+  cursor: pointer;
+}
+
+input[type='datetime-local']::-webkit-calendar-picker-indicator {
+  filter: invert(0.7);
+  cursor: pointer;
+}
